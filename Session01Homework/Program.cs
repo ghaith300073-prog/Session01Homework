@@ -20,6 +20,7 @@ namespace Session01Homework
             //Console.WriteLine("==========================");
             //Console.WriteLine($"Name     : " + name);
             //Console.WriteLine($"Age      : " + age);
+            //Console.WriteLine($"Height   :"  + height+"m");
             //Console.WriteLine($"Initial  : " + initial);
             //Console.WriteLine($"Student? : " + student);
             //Console.WriteLine("==========================");
